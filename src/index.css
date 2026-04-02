@@ -2,3 +2,8 @@
 
 /* Enable class-based dark mode for Tailwind v4 */
 @variant dark (&:where(.dark, .dark *));
+
+/* Remove browser focus outline on Recharts elements when tapped on mobile */
+.recharts-wrapper *:focus {
+  outline: none !important;
+}
