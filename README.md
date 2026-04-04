@@ -105,7 +105,7 @@ npm run preview
 - **formatINR utility** — Centralized currency formatting using `Intl.NumberFormat` ensures consistent ₹ display across all pages
 - **Mobile-first responsive** — Bottom navigation on mobile (`flex lg:hidden`), sidebar on desktop (`hidden lg:flex`)
 
----
+----
 
 ## 📄 License
 
